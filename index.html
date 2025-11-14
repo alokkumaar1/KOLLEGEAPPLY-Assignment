@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Innovation University - Premier Technology Education</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Tech Innovation University</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#overview"><i class="fas fa-home"></i> Overview</a></li>
+                <li><a href="#courses"><i class="fas fa-book"></i> Courses</a></li>
+                <li><a href="#fees"><i class="fas fa-rupee-sign"></i> Fees</a></li>
+                <li><a href="#placements"><i class="fas fa-briefcase"></i> Placements</a></li>
+                <li><a href="#facilities"><i class="fas fa-building"></i> Facilities</a></li>
+                <li><a href="university2.html" style="color: #d35400; font-weight: 600;"><i class="fas fa-university"></i> View GBI</a></li>
+            </ul>
+            <div class="nav-cta">
+                <button class="btn-secondary" onclick="openModal()"><i class="fas fa-calculator"></i> Check Fees</button>
+            </div>
+            <div class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-award"></i>
+                    <span>NAAC Accredited | UGC Recognized</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-highlight">Tech Innovation</span> University
+                </h1>
+                <p class="hero-subtitle">Shaping Future Leaders Since 1995 | Premier Technology Education</p>
+                <p class="hero-description">Join 5000+ students in India's leading technology university. Experience world-class education with industry-oriented curriculum, cutting-edge facilities, and 95% placement rate.</p>
+                <div class="hero-stats-mini">
+                    <div class="mini-stat">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <span class="mini-stat-number">5000+</span>
+                            <span class="mini-stat-label">Students</span>
+                        </div>
+                    </div>
+                    <div class="mini-stat">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <div>
+                            <span class="mini-stat-number">150+</span>
+                            <span class="mini-stat-label">Faculty</span>
+                        </div>
+                    </div>
+                    <div class="mini-stat">
+                        <i class="fas fa-briefcase"></i>
+                        <div>
+                            <span class="mini-stat-number">95%</span>
+                            <span class="mini-stat-label">Placement</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn-primary btn-hero" onclick="openModal()">
+                        <i class="fas fa-calculator"></i>
+                        <span>Check Course-wise Fees</span>
+                    </button>
+                    <button class="btn-secondary btn-hero" onclick="downloadBrochure()">
+                        <i class="fas fa-download"></i>
+                        <span>Download Brochure</span>
+                    </button>
+                    <button class="btn-primary btn-hero btn-apply" onclick="scrollToForm()">
+                        <i class="fas fa-paper-plane"></i>
+                        <span>Apply Now</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i class="fas fa-star"></i>
+                    About Us
+                </span>
+                <h2 class="section-title">University Overview</h2>
+                <p class="section-description">Tech Innovation University is a premier institution dedicated to excellence in technology and innovation. With state-of-the-art infrastructure and industry-oriented curriculum, we prepare students for successful careers in the digital age.</p>
+            </div>
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>5000+</h3>
+                    <p>Active Students</p>
+                    <span class="stat-trend">
+                        <i class="fas fa-arrow-up"></i>
+                        Growing
+                    </span>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>150+</h3>
+                    <p>Expert Faculty</p>
+                    <span class="stat-trend">
+                        <i class="fas fa-arrow-up"></i>
+                        Experienced
+                    </span>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>95%</h3>
+                    <p>Placement Rate</p>
+                    <span class="stat-trend">
+                        <i class="fas fa-arrow-up"></i>
+                        Excellent
+                    </span>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>50+</h3>
+                    <p>Acres Campus</p>
+                    <span class="stat-trend">
+                        <i class="fas fa-arrow-up"></i>
+                        Spacious
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i class="fas fa-graduation-cap"></i>
+                    Programs
+                </span>
+                <h2 class="section-title">Our Courses</h2>
+                <p class="section-subtitle">Choose from our wide range of industry-oriented programs designed to shape your future</p>
+            </div>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-badge">Popular</div>
+                    <div class="course-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>B.Tech Computer Science</h3>
+                    <p class="course-duration">
+                        <i class="fas fa-clock"></i> 4 Years | 
+                        <i class="fas fa-user-graduate"></i> Intake: 180
+                    </p>
+                    <p class="course-desc">Cutting-edge curriculum with AI, ML, and Data Science specializations</p>
+                    <div class="course-features">
+                        <span><i class="fas fa-check-circle"></i> AI & ML</span>
+                        <span><i class="fas fa-check-circle"></i> Data Science</span>
+                        <span><i class="fas fa-check-circle"></i> Cyber Security</span>
+                    </div>
+                    <div class="course-footer">
+                        <span class="course-fee">₹2.5L - ₹2.75L/year</span>
+                        <button class="btn-course" onclick="openModal()">View Details</button>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>B.Tech Mechanical</h3>
+                    <p class="course-duration">
+                        <i class="fas fa-clock"></i> 4 Years | 
+                        <i class="fas fa-user-graduate"></i> Intake: 120
+                    </p>
+                    <p class="course-desc">Industry-focused program with robotics and automation focus</p>
+                    <div class="course-features">
+                        <span><i class="fas fa-check-circle"></i> Robotics</span>
+                        <span><i class="fas fa-check-circle"></i> Automation</span>
+                        <span><i class="fas fa-check-circle"></i> Automotive</span>
+                    </div>
+                    <div class="course-footer">
+                        <span class="course-fee">₹2.2L - ₹2.4L/year</span>
+                        <button class="btn-course" onclick="openModal()">View Details</button>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-badge">Top Rated</div>
+                    <div class="course-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>MBA</h3>
+                    <p class="course-duration">
+                        <i class="fas fa-clock"></i> 2 Years | 
+                        <i class="fas fa-user-graduate"></i> Intake: 240
+                    </p>
+                    <p class="course-desc">Specializations in Finance, Marketing, and Human Resources</p>
+                    <div class="course-features">
+                        <span><i class="fas fa-check-circle"></i> Finance</span>
+                        <span><i class="fas fa-check-circle"></i> Marketing</span>
+                        <span><i class="fas fa-check-circle"></i> HR</span>
+                    </div>
+                    <div class="course-footer">
+                        <span class="course-fee">₹3.4L - ₹3.8L/year</span>
+                        <button class="btn-course" onclick="openModal()">View Details</button>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>B.Tech ECE</h3>
+                    <p class="course-duration">
+                        <i class="fas fa-clock"></i> 4 Years | 
+                        <i class="fas fa-user-graduate"></i> Intake: 150
+                    </p>
+                    <p class="course-desc">VLSI, Embedded Systems, and Communication Systems</p>
+                    <div class="course-features">
+                        <span><i class="fas fa-check-circle"></i> VLSI</span>
+                        <span><i class="fas fa-check-circle"></i> Embedded</span>
+                        <span><i class="fas fa-check-circle"></i> Communication</span>
+                    </div>
+                    <div class="course-footer">
+                        <span class="course-fee">₹2.3L - ₹2.5L/year</span>
+                        <button class="btn-course" onclick="openModal()">View Details</button>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3>B.Tech Civil</h3>
+                    <p class="course-duration">
+                        <i class="fas fa-clock"></i> 4 Years | 
+                        <i class="fas fa-user-graduate"></i> Intake: 100
+                    </p>
+                    <p class="course-desc">Infrastructure development and sustainable construction</p>
+                    <div class="course-features">
+                        <span><i class="fas fa-check-circle"></i> Infrastructure</span>
+                        <span><i class="fas fa-check-circle"></i> Construction</span>
+                        <span><i class="fas fa-check-circle"></i> Sustainable</span>
+                    </div>
+                    <div class="course-footer">
+                        <span class="course-fee">₹2.0L - ₹2.2L/year</span>
+                        <button class="btn-course" onclick="openModal()">View Details</button>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>BBA</h3>
+                    <p class="course-duration">
+                        <i class="fas fa-clock"></i> 3 Years | 
+                        <i class="fas fa-user-graduate"></i> Intake: 180
+                    </p>
+                    <p class="course-desc">Foundation in business management and entrepreneurship</p>
+                    <div class="course-features">
+                        <span><i class="fas fa-check-circle"></i> Management</span>
+                        <span><i class="fas fa-check-circle"></i> Entrepreneurship</span>
+                        <span><i class="fas fa-check-circle"></i> Business</span>
+                    </div>
+                    <div class="course-footer">
+                        <span class="course-fee">₹1.8L - ₹2.0L/year</span>
+                        <button class="btn-course" onclick="openModal()">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fees Section -->
+    <section id="fees" class="section fees-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i class="fas fa-rupee-sign"></i>
+                    Pricing
+                </span>
+                <h2 class="section-title">Transparent Fee Structure</h2>
+                <p class="section-subtitle">Affordable education with flexible payment options and scholarship opportunities</p>
+            </div>
+            <div class="fees-highlight">
+                <div class="fees-content">
+                    <div class="fees-features">
+                        <div class="fee-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Scholarships Available</span>
+                        </div>
+                        <div class="fee-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Flexible Payment Plans</span>
+                        </div>
+                        <div class="fee-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>No Hidden Charges</span>
+                        </div>
+                        <div class="fee-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>EMI Options Available</span>
+                        </div>
+                    </div>
+                    <p class="fees-description">Our fee structure is designed to be accessible while maintaining the highest quality of education. We offer merit-based scholarships, need-based financial aid, and flexible payment options to make quality education affordable for everyone.</p>
+                    <button class="btn-primary btn-large" onclick="openModal()">
+                        <i class="fas fa-calculator"></i>
+                        View Detailed Course-wise Fees
+                    </button>
+                </div>
+                <div class="fees-visual">
+                    <div class="fee-card-highlight">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Starting From</h3>
+                        <div class="fee-amount">₹1.8L</div>
+                        <p>Per Year</p>
+                        <span class="fee-note">*Varies by course</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="section achievements-section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i class="fas fa-trophy"></i>
+                    Recognition
+                </span>
+                <h2 class="section-title">Awards & Achievements</h2>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>NAAC Accredited</h3>
+                    <p>Grade 'A' Accreditation</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Top 50</h3>
+                    <p>Engineering Colleges in India</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>5 Star</h3>
+                    <p>Rating for Infrastructure</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>ISO Certified</h3>
+                    <p>Quality Management System</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Placements Section -->
+    <section id="placements" class="section placements-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i class="fas fa-briefcase"></i>
+                    Career
+                </span>
+                <h2 class="section-title">Placements & Career</h2>
+                <p class="section-subtitle">Excellent placement record with top-tier companies and industry leaders</p>
+            </div>
+            <div class="placements-content">
+                <div class="placement-stats">
+                    <div class="placement-stat">
+                        <div class="placement-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>95%</h3>
+                        <p>Placement Rate</p>
+                        <span class="stat-badge success">Industry Leading</span>
+                    </div>
+                    <div class="placement-stat">
+                        <div class="placement-icon">
+                            <i class="fas fa-rupee-sign"></i>
+                        </div>
+                        <h3>₹12.5 LPA</h3>
+                        <p>Average Package</p>
+                        <span class="stat-badge">Above Average</span>
+                    </div>
+                    <div class="placement-stat highlight">
+                        <div class="placement-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>₹45 LPA</h3>
+                        <p>Highest Package</p>
+                        <span class="stat-badge highlight-badge">Record Breaking</span>
+                    </div>
+                    <div class="placement-stat">
+                        <div class="placement-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>200+</h3>
+                        <p>Recruiting Companies</p>
+                        <span class="stat-badge">Growing Network</span>
+                    </div>
+                </div>
+                <div class="companies-grid">
+                    <div class="companies-header">
+                        <h3><i class="fas fa-handshake"></i> Top Recruiters</h3>
+                        <p>Our students are placed in leading global companies</p>
+                    </div>
+                    <div class="companies-list">
+                        <div class="company-item">
+                            <i class="fab fa-microsoft"></i>
+                            <span>Microsoft</span>
+                        </div>
+                        <div class="company-item">
+                            <i class="fab fa-google"></i>
+                            <span>Google</span>
+                        </div>
+                        <div class="company-item">
+                            <i class="fab fa-amazon"></i>
+                            <span>Amazon</span>
+                        </div>
+                        <div class="company-item">
+                            <span class="company-text">TCS</span>
+                        </div>
+                        <div class="company-item">
+                            <span class="company-text">Infosys</span>
+                        </div>
+                        <div class="company-item">
+                            <span class="company-text">Wipro</span>
+                        </div>
+                        <div class="company-item">
+                            <span class="company-text">Accenture</span>
+                        </div>
+                        <div class="company-item">
+                            <span class="company-text">IBM</span>
+                        </div>
+                        <div class="company-item">
+                            <span class="company-text">Cognizant</span>
+                        </div>
+                        <div class="company-item">
+                            <span class="company-text">HCL</span>
+                        </div>
+                        <div class="company-item">
+                            <span class="company-text">Deloitte</span>
+                        </div>
+                        <div class="company-item">
+                            <span class="company-text">EY</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="section facilities-section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i class="fas fa-building"></i>
+                    Infrastructure
+                </span>
+                <h2 class="section-title">World-Class Facilities</h2>
+                <p class="section-subtitle">State-of-the-art infrastructure for holistic development and academic excellence</p>
+            </div>
+            <div class="facilities-grid">
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Central Library</h3>
+                    <p>1,00,000+ books, e-resources, and digital databases with 24/7 access</p>
+                    <div class="facility-stats">
+                        <span><i class="fas fa-book"></i> 1L+ Books</span>
+                        <span><i class="fas fa-wifi"></i> Digital Access</span>
+                    </div>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Modern Labs</h3>
+                    <p>State-of-the-art laboratories for all engineering disciplines with latest equipment</p>
+                    <div class="facility-stats">
+                        <span><i class="fas fa-microscope"></i> Advanced Equipment</span>
+                        <span><i class="fas fa-users"></i> 50+ Labs</span>
+                    </div>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Hostel Facilities</h3>
+                    <p>Separate hostels for boys and girls with modern amenities and Wi-Fi</p>
+                    <div class="facility-stats">
+                        <span><i class="fas fa-bed"></i> Comfortable Rooms</span>
+                        <span><i class="fas fa-wifi"></i> High-Speed Wi-Fi</span>
+                    </div>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <h3>Sports Complex</h3>
+                    <p>Olympic-size swimming pool, gym, and multiple sports courts for all activities</p>
+                    <div class="facility-stats">
+                        <span><i class="fas fa-swimming-pool"></i> Olympic Pool</span>
+                        <span><i class="fas fa-dumbbell"></i> Modern Gym</span>
+                    </div>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Cafeteria</h3>
+                    <p>Multi-cuisine food court with hygienic and affordable meals for all</p>
+                    <div class="facility-stats">
+                        <span><i class="fas fa-utensils"></i> Multi-Cuisine</span>
+                        <span><i class="fas fa-heart"></i> Hygienic</span>
+                    </div>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Computer Center</h3>
+                    <p>24/7 access to high-speed internet and computing resources for students</p>
+                    <div class="facility-stats">
+                        <span><i class="fas fa-server"></i> 24/7 Access</span>
+                        <span><i class="fas fa-tachometer-alt"></i> High-Speed</span>
+                    </div>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <h3>Medical Center</h3>
+                    <p>On-campus health center with qualified medical professionals available 24/7</p>
+                    <div class="facility-stats">
+                        <span><i class="fas fa-user-md"></i> Expert Doctors</span>
+                        <span><i class="fas fa-clock"></i> 24/7 Service</span>
+                    </div>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <h3>Transportation</h3>
+                    <p>College buses covering all major routes in the city with comfortable seating</p>
+                    <div class="facility-stats">
+                        <span><i class="fas fa-route"></i> All Routes</span>
+                        <span><i class="fas fa-shield-alt"></i> Safe & Secure</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i class="fas fa-quote-left"></i>
+                    Testimonials
+                </span>
+                <h2 class="section-title">What Our Students Say</h2>
+                <p class="section-subtitle">Hear from our alumni and current students about their experience</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The practical approach to learning and industry exposure helped me secure a job at Microsoft. The faculty is excellent and always supportive."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Rajesh Kumar</h4>
+                            <p>B.Tech CS, 2023 | Software Engineer at Microsoft</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The campus facilities are world-class, and the placement cell is very active. I got placed in Amazon with a package of ₹18 LPA in my final year."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Priya Sharma</h4>
+                            <p>B.Tech ECE, 2023 | Cloud Engineer at Amazon</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The MBA program here transformed my career. The industry connections and practical learning helped me land a role at Deloitte with excellent growth opportunities."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Amit Patel</h4>
+                            <p>MBA Finance, 2022 | Consultant at Deloitte</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Form Section -->
+    <section id="apply" class="section apply-section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i class="fas fa-paper-plane"></i>
+                    Admission
+                </span>
+                <h2 class="section-title">Apply for Admission</h2>
+                <p class="section-subtitle">Start your journey towards a successful career. Fill the form below and our team will contact you soon.</p>
+            </div>
+            <div class="form-container">
+                <div class="form-info">
+                    <h3><i class="fas fa-info-circle"></i> Why Choose Us?</h3>
+                    <ul class="form-benefits">
+                        <li><i class="fas fa-check"></i> NAAC Accredited Grade 'A'</li>
+                        <li><i class="fas fa-check"></i> 95% Placement Rate</li>
+                        <li><i class="fas fa-check"></i> Industry-Oriented Curriculum</li>
+                        <li><i class="fas fa-check"></i> World-Class Infrastructure</li>
+                        <li><i class="fas fa-check"></i> Expert Faculty Members</li>
+                        <li><i class="fas fa-check"></i> Scholarship Opportunities</li>
+                        <li><i class="fas fa-check"></i> Flexible Payment Options</li>
+                        <li><i class="fas fa-check"></i> 200+ Recruiting Companies</li>
+                    </ul>
+                    <div class="form-contact">
+                        <h4><i class="fas fa-phone"></i> Need Help?</h4>
+                        <p>Call us: <strong>+91-XXXXXXXXXX</strong></p>
+                        <p>Email: <strong>admissions@tiu.edu.in</strong></p>
+                    </div>
+                </div>
+                <form id="leadForm" class="lead-form">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="state">State *</label>
+                    <select id="state" name="state" required>
+                        <option value="">Select State</option>
+                        <option value="Andhra Pradesh">Andhra Pradesh</option>
+                        <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                        <option value="Assam">Assam</option>
+                        <option value="Bihar">Bihar</option>
+                        <option value="Chhattisgarh">Chhattisgarh</option>
+                        <option value="Goa">Goa</option>
+                        <option value="Gujarat">Gujarat</option>
+                        <option value="Haryana">Haryana</option>
+                        <option value="Himachal Pradesh">Himachal Pradesh</option>
+                        <option value="Jharkhand">Jharkhand</option>
+                        <option value="Karnataka">Karnataka</option>
+                        <option value="Kerala">Kerala</option>
+                        <option value="Madhya Pradesh">Madhya Pradesh</option>
+                        <option value="Maharashtra">Maharashtra</option>
+                        <option value="Manipur">Manipur</option>
+                        <option value="Meghalaya">Meghalaya</option>
+                        <option value="Mizoram">Mizoram</option>
+                        <option value="Nagaland">Nagaland</option>
+                        <option value="Odisha">Odisha</option>
+                        <option value="Punjab">Punjab</option>
+                        <option value="Rajasthan">Rajasthan</option>
+                        <option value="Sikkim">Sikkim</option>
+                        <option value="Tamil Nadu">Tamil Nadu</option>
+                        <option value="Telangana">Telangana</option>
+                        <option value="Tripura">Tripura</option>
+                        <option value="Uttar Pradesh">Uttar Pradesh</option>
+                        <option value="Uttarakhand">Uttarakhand</option>
+                        <option value="West Bengal">West Bengal</option>
+                        <option value="Andaman and Nicobar Islands">Andaman and Nicobar Islands</option>
+                        <option value="Chandigarh">Chandigarh</option>
+                        <option value="Dadra and Nagar Haveli and Daman and Diu">Dadra and Nagar Haveli and Daman and Diu</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="Jammu and Kashmir">Jammu and Kashmir</option>
+                        <option value="Ladakh">Ladakh</option>
+                        <option value="Lakshadweep">Lakshadweep</option>
+                        <option value="Puducherry">Puducherry</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="course">Course Interested *</label>
+                    <select id="course" name="course" required>
+                        <option value="">Select Course</option>
+                        <option value="B.Tech Computer Science">B.Tech Computer Science</option>
+                        <option value="B.Tech Mechanical Engineering">B.Tech Mechanical Engineering</option>
+                        <option value="B.Tech Electronics & Communication">B.Tech Electronics & Communication</option>
+                        <option value="B.Tech Civil Engineering">B.Tech Civil Engineering</option>
+                        <option value="MBA - Finance">MBA - Finance</option>
+                        <option value="MBA - Marketing">MBA - Marketing</option>
+                        <option value="MBA - Human Resources">MBA - Human Resources</option>
+                        <option value="BBA">BBA</option>
+                        <option value="MCA">MCA</option>
+                        <option value="M.Tech Computer Science">M.Tech Computer Science</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="intakeYear">Intake Year *</label>
+                    <select id="intakeYear" name="intakeYear" required>
+                        <option value="">Select Year</option>
+                        <option value="2025">2025</option>
+                        <option value="2026">2026</option>
+                        <option value="2027">2027</option>
+                    </select>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="consent" name="consent" required>
+                    <label for="consent">I agree to be contacted by the university *</label>
+                </div>
+                
+                    <button type="submit" class="btn-primary btn-submit">
+                        <i class="fas fa-paper-plane"></i>
+                        <span>Submit Application</span>
+                    </button>
+                </form>
+                <div id="formMessage" class="form-message"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fees Modal -->
+    <div id="feeModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Course-wise Fee Structure</h2>
+            <div id="feeContent"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Tech Innovation University</span>
+                    </div>
+                    <p>Premier technology education institution shaping future leaders since 1995. Excellence in innovation, technology, and research.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#overview"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="#courses"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                        <li><a href="#fees"><i class="fas fa-chevron-right"></i> Fee Structure</a></li>
+                        <li><a href="#placements"><i class="fas fa-chevron-right"></i> Placements</a></li>
+                        <li><a href="#facilities"><i class="fas fa-chevron-right"></i> Facilities</a></li>
+                        <li><a href="university2.html"><i class="fas fa-chevron-right"></i> View Global Business Institute</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Education City, Tech Park, India</li>
+                        <li><i class="fas fa-phone"></i> +91-XXXXXXXXXX</li>
+                        <li><i class="fas fa-envelope"></i> admissions@tiu.edu.in</li>
+                        <li><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get updates about courses and admission</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Tech Innovation University. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

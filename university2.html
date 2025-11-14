@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Business Institute</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <style>
+        .hero {
+            background: linear-gradient(135deg, #d35400, #e67e22);
+        }
+        .logo {
+            color: #d35400;
+        }
+        .btn-primary {
+            background: #d35400;
+        }
+        .btn-secondary {
+            border-color: #d35400;
+            color: #d35400;
+        }
+        .section h2 {
+            color: #d35400;
+        }
+        .stat-item h3 {
+            color: #d35400;
+        }
+        .course-card h3 {
+            color: #d35400;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">GBI</div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#fees">Fees</a></li>
+                <li><a href="#placements">Placements</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="index.html" style="color: #2c5aa0; font-weight: 600;"><i class="fas fa-university"></i> View TIU</a></li>
+            </ul>
+            <div class="nav-cta">
+                <button class="btn-secondary" onclick="openModal()">Check Fees</button>
+            </div>
+            <div class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Global Business Institute</h1>
+            <p>Excellence in Business Education Since 1985</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="openModal()">Check Course-wise Fees</button>
+                <button class="btn-secondary" onclick="downloadBrochure()">Download Brochure</button>
+                <button class="btn-primary" onclick="scrollToForm()">Apply Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section">
+        <div class="container">
+            <h2>Institute Overview</h2>
+            <p>Global Business Institute is a premier business school dedicated to developing future business leaders through innovative programs and global exposure.</p>
+            <div class="stats">
+                <div class="stat-item">
+                    <h3>3000+</h3>
+                    <p>Students</p>
+                </div>
+                <div class="stat-item">
+                    <h3>120+</h3>
+                    <p>Faculty</p>
+                </div>
+                <div class="stat-item">
+                    <h3>92%</h3>
+                    <p>Placement Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section bg-light">
+        <div class="container">
+            <h2>Our Programs</h2>
+            <p class="section-subtitle">Comprehensive business programs designed for industry leaders</p>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-icon">💰</div>
+                    <h3>MBA - Finance</h3>
+                    <p class="course-duration">2 Years | Annual Intake: 120</p>
+                    <p class="course-desc">Investment banking, corporate finance, and financial planning</p>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">📈</div>
+                    <h3>MBA - Marketing</h3>
+                    <p class="course-duration">2 Years | Annual Intake: 100</p>
+                    <p class="course-desc">Digital marketing, brand management, and sales strategies</p>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">💼</div>
+                    <h3>BBA</h3>
+                    <p class="course-duration">3 Years | Annual Intake: 180</p>
+                    <p class="course-desc">Foundation in business administration and entrepreneurship</p>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">👥</div>
+                    <h3>MBA - HR</h3>
+                    <p class="course-duration">2 Years | Annual Intake: 80</p>
+                    <p class="course-desc">Human resource management and organizational behavior</p>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🌐</div>
+                    <h3>MBA - International Business</h3>
+                    <p class="course-duration">2 Years | Annual Intake: 60</p>
+                    <p class="course-desc">Global business strategies and cross-cultural management</p>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🔧</div>
+                    <h3>MBA - Operations</h3>
+                    <p class="course-duration">2 Years | Annual Intake: 70</p>
+                    <p class="course-desc">Supply chain management and operations optimization</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fees Section -->
+    <section id="fees" class="section">
+        <div class="container">
+            <h2>Fee Structure</h2>
+            <p class="section-subtitle">Competitive fee structure with scholarship opportunities</p>
+            <div class="fees-highlight">
+                <p>We offer flexible payment plans and merit-based scholarships. Click below to view detailed program-wise fees.</p>
+                <button class="btn-primary" onclick="openModal()">View Program-wise Fees</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Placements Section -->
+    <section id="placements" class="section bg-light">
+        <div class="container">
+            <h2>Placements & Career</h2>
+            <p class="section-subtitle">Outstanding placement record with leading corporations</p>
+            <div class="placements-content">
+                <div class="placement-stats">
+                    <div class="placement-stat">
+                        <h3>92%</h3>
+                        <p>Placement Rate</p>
+                    </div>
+                    <div class="placement-stat">
+                        <h3>₹11.8 LPA</h3>
+                        <p>Average Package</p>
+                    </div>
+                    <div class="placement-stat">
+                        <h3>₹38 LPA</h3>
+                        <p>Highest Package</p>
+                    </div>
+                    <div class="placement-stat">
+                        <h3>180+</h3>
+                        <p>Recruiting Companies</p>
+                    </div>
+                </div>
+                <div class="companies-grid">
+                    <h3>Top Recruiters</h3>
+                    <div class="companies-list">
+                        <span class="company-tag">Goldman Sachs</span>
+                        <span class="company-tag">JP Morgan</span>
+                        <span class="company-tag">McKinsey</span>
+                        <span class="company-tag">BCG</span>
+                        <span class="company-tag">Deloitte</span>
+                        <span class="company-tag">PwC</span>
+                        <span class="company-tag">EY</span>
+                        <span class="company-tag">KPMG</span>
+                        <span class="company-tag">HDFC Bank</span>
+                        <span class="company-tag">ICICI Bank</span>
+                        <span class="company-tag">Axis Bank</span>
+                        <span class="company-tag">Reliance</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="section">
+        <div class="container">
+            <h2>Facilities & Infrastructure</h2>
+            <p class="section-subtitle">Premium facilities for academic and professional excellence</p>
+            <div class="facilities-grid">
+                <div class="facility-card">
+                    <div class="facility-icon">📚</div>
+                    <h3>Business Library</h3>
+                    <p>Extensive collection of business journals, case studies, and research databases</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">💼</div>
+                    <h3>Corporate Training Center</h3>
+                    <p>Simulated business environments for practical learning</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🏠</div>
+                    <h3>Hostel Facilities</h3>
+                    <p>Comfortable accommodation with modern amenities and Wi-Fi</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🎯</div>
+                    <h3>Placement Cell</h3>
+                    <p>Dedicated placement support with industry connections</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🍽️</div>
+                    <h3>Food Court</h3>
+                    <p>Multi-cuisine dining options with healthy meal choices</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">💻</div>
+                    <h3>Computer Labs</h3>
+                    <p>Latest software and tools for business analytics and research</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🎤</div>
+                    <h3>Auditorium</h3>
+                    <p>State-of-the-art auditorium for seminars and corporate events</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🚌</div>
+                    <h3>Transportation</h3>
+                    <p>Comfortable bus services connecting all major areas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Form Section -->
+    <section id="apply" class="section">
+        <div class="container">
+            <h2>Apply for Admission</h2>
+            <form id="leadForm" class="lead-form">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="state">State *</label>
+                    <select id="state" name="state" required>
+                        <option value="">Select State</option>
+                        <option value="Andhra Pradesh">Andhra Pradesh</option>
+                        <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                        <option value="Assam">Assam</option>
+                        <option value="Bihar">Bihar</option>
+                        <option value="Chhattisgarh">Chhattisgarh</option>
+                        <option value="Goa">Goa</option>
+                        <option value="Gujarat">Gujarat</option>
+                        <option value="Haryana">Haryana</option>
+                        <option value="Himachal Pradesh">Himachal Pradesh</option>
+                        <option value="Jharkhand">Jharkhand</option>
+                        <option value="Karnataka">Karnataka</option>
+                        <option value="Kerala">Kerala</option>
+                        <option value="Madhya Pradesh">Madhya Pradesh</option>
+                        <option value="Maharashtra">Maharashtra</option>
+                        <option value="Manipur">Manipur</option>
+                        <option value="Meghalaya">Meghalaya</option>
+                        <option value="Mizoram">Mizoram</option>
+                        <option value="Nagaland">Nagaland</option>
+                        <option value="Odisha">Odisha</option>
+                        <option value="Punjab">Punjab</option>
+                        <option value="Rajasthan">Rajasthan</option>
+                        <option value="Sikkim">Sikkim</option>
+                        <option value="Tamil Nadu">Tamil Nadu</option>
+                        <option value="Telangana">Telangana</option>
+                        <option value="Tripura">Tripura</option>
+                        <option value="Uttar Pradesh">Uttar Pradesh</option>
+                        <option value="Uttarakhand">Uttarakhand</option>
+                        <option value="West Bengal">West Bengal</option>
+                        <option value="Andaman and Nicobar Islands">Andaman and Nicobar Islands</option>
+                        <option value="Chandigarh">Chandigarh</option>
+                        <option value="Dadra and Nagar Haveli and Daman and Diu">Dadra and Nagar Haveli and Daman and Diu</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="Jammu and Kashmir">Jammu and Kashmir</option>
+                        <option value="Ladakh">Ladakh</option>
+                        <option value="Lakshadweep">Lakshadweep</option>
+                        <option value="Puducherry">Puducherry</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="course">Program Interested *</label>
+                    <select id="course" name="course" required>
+                        <option value="">Select Program</option>
+                        <option value="MBA - Finance">MBA - Finance</option>
+                        <option value="MBA - Marketing">MBA - Marketing</option>
+                        <option value="MBA - Human Resources">MBA - Human Resources</option>
+                        <option value="MBA - International Business">MBA - International Business</option>
+                        <option value="MBA - Operations">MBA - Operations</option>
+                        <option value="BBA">BBA</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="intakeYear">Intake Year *</label>
+                    <select id="intakeYear" name="intakeYear" required>
+                        <option value="">Select Year</option>
+                        <option value="2025">2025</option>
+                        <option value="2026">2026</option>
+                        <option value="2027">2027</option>
+                    </select>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="consent" name="consent" required>
+                    <label for="consent">I agree to be contacted by the institute *</label>
+                </div>
+                
+                <button type="submit" class="btn-primary">Submit Application</button>
+            </form>
+            <div id="formMessage" class="form-message"></div>
+        </div>
+    </section>
+
+    <!-- Fees Modal -->
+    <div id="feeModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Program-wise Fee Structure</h2>
+            <div id="feeContent"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" style="background: #2c3e50; color: white; padding: 3rem 0 1rem;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <h3 style="color: white; margin-bottom: 1rem;">Global Business Institute</h3>
+                <p style="color: #ecf0f1; margin-bottom: 1.5rem;">Excellence in Business Education Since 1985</p>
+                <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                    <a href="index.html" style="color: #3498db; text-decoration: none; font-weight: 600;">
+                        <i class="fas fa-arrow-left"></i> View Tech Innovation University
+                    </a>
+                </div>
+            </div>
+            <div style="text-align: center; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1);">
+                <p style="color: #95a5a6;">&copy; 2024 Global Business Institute. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,297 @@
+{
+  "university": "Tech Innovation University",
+  "courses": {
+    "engineering": {
+      "undergraduate": [
+        {
+          "id": "BTECH-CS",
+          "name": "B.Tech Computer Science",
+          "duration": "4 Years",
+          "intake": 180,
+          "eligibility": {
+            "qualification": "10+2 with PCM",
+            "minimumPercentage": 60,
+            "entranceExam": "JEE Main / State Entrance"
+          },
+          "specializations": [
+            {
+              "name": "AI & ML",
+              "description": "Artificial Intelligence and Machine Learning"
+            },
+            {
+              "name": "Data Science",
+              "description": "Data Analytics and Big Data"
+            },
+            {
+              "name": "Cyber Security",
+              "description": "Information Security and Network Security"
+            },
+            {
+              "name": "Cloud Computing",
+              "description": "Cloud Infrastructure and Services"
+            }
+          ],
+          "careerOptions": [
+            "Software Engineer",
+            "Data Scientist",
+            "AI/ML Engineer",
+            "Cloud Architect"
+          ]
+        },
+        {
+          "id": "BTECH-ME",
+          "name": "B.Tech Mechanical Engineering",
+          "duration": "4 Years",
+          "intake": 120,
+          "eligibility": {
+            "qualification": "10+2 with PCM",
+            "minimumPercentage": 55,
+            "entranceExam": "JEE Main / State Entrance"
+          },
+          "specializations": [
+            {
+              "name": "Automotive",
+              "description": "Vehicle Design and Manufacturing"
+            },
+            {
+              "name": "Robotics",
+              "description": "Robotic Systems and Automation"
+            },
+            {
+              "name": "Thermal Engineering",
+              "description": "Heat Transfer and Energy Systems"
+            }
+          ],
+          "careerOptions": [
+            "Mechanical Design Engineer",
+            "Production Engineer",
+            "Quality Control Engineer"
+          ]
+        },
+        {
+          "id": "BTECH-ECE",
+          "name": "B.Tech Electronics & Communication",
+          "duration": "4 Years",
+          "intake": 150,
+          "eligibility": {
+            "qualification": "10+2 with PCM",
+            "minimumPercentage": 55,
+            "entranceExam": "JEE Main / State Entrance"
+          },
+          "specializations": [
+            {
+              "name": "VLSI",
+              "description": "Very Large Scale Integration"
+            },
+            {
+              "name": "Embedded Systems",
+              "description": "Microcontroller and Embedded Design"
+            },
+            {
+              "name": "Communication Systems",
+              "description": "Wireless and Digital Communication"
+            }
+          ],
+          "careerOptions": [
+            "Electronics Engineer",
+            "Communication Engineer",
+            "Embedded Systems Developer"
+          ]
+        }
+      ],
+      "postgraduate": [
+        {
+          "id": "MTECH-CS",
+          "name": "M.Tech Computer Science",
+          "duration": "2 Years",
+          "intake": 60,
+          "eligibility": {
+            "qualification": "B.Tech in CS/IT/ECE",
+            "minimumPercentage": 60,
+            "entranceExam": "GATE"
+          },
+          "specializations": [
+            {
+              "name": "Machine Learning",
+              "description": "Advanced ML Algorithms and Applications"
+            },
+            {
+              "name": "Distributed Systems",
+              "description": "Cloud and Distributed Computing"
+            }
+          ]
+        }
+      ]
+    },
+    "management": {
+      "undergraduate": [
+        {
+          "id": "BBA",
+          "name": "Bachelor of Business Administration",
+          "duration": "3 Years",
+          "intake": 180,
+          "eligibility": {
+            "qualification": "10+2",
+            "minimumPercentage": 50,
+            "entranceExam": "Not Required"
+          },
+          "specializations": [
+            {
+              "name": "General Management",
+              "description": "Core Business Management"
+            },
+            {
+              "name": "Entrepreneurship",
+              "description": "Startup and Business Development"
+            },
+            {
+              "name": "International Business",
+              "description": "Global Business Operations"
+            }
+          ]
+        }
+      ],
+      "postgraduate": [
+        {
+          "id": "MBA-FIN",
+          "name": "MBA - Finance",
+          "duration": "2 Years",
+          "intake": 120,
+          "eligibility": {
+            "qualification": "Graduation",
+            "minimumPercentage": 50,
+            "entranceExam": "CAT/MAT/XAT/CMAT"
+          },
+          "specializations": [
+            {
+              "name": "Investment Banking",
+              "description": "Financial Markets and Investment"
+            },
+            {
+              "name": "Corporate Finance",
+              "description": "Financial Planning and Analysis"
+            },
+            {
+              "name": "Financial Planning",
+              "description": "Wealth Management and Planning"
+            }
+          ],
+          "careerOptions": [
+            "Financial Analyst",
+            "Investment Banker",
+            "Corporate Finance Manager"
+          ]
+        },
+        {
+          "id": "MBA-MKT",
+          "name": "MBA - Marketing",
+          "duration": "2 Years",
+          "intake": 100,
+          "eligibility": {
+            "qualification": "Graduation",
+            "minimumPercentage": 50,
+            "entranceExam": "CAT/MAT/XAT/CMAT"
+          },
+          "specializations": [
+            {
+              "name": "Digital Marketing",
+              "description": "Online Marketing and Social Media"
+            },
+            {
+              "name": "Brand Management",
+              "description": "Brand Strategy and Positioning"
+            },
+            {
+              "name": "Sales Management",
+              "description": "Sales Strategy and Channel Management"
+            }
+          ],
+          "careerOptions": [
+            "Marketing Manager",
+            "Brand Manager",
+            "Digital Marketing Specialist"
+          ]
+        },
+        {
+          "id": "MBA-HR",
+          "name": "MBA - Human Resources",
+          "duration": "2 Years",
+          "intake": 80,
+          "eligibility": {
+            "qualification": "Graduation",
+            "minimumPercentage": 50,
+            "entranceExam": "CAT/MAT/XAT/CMAT"
+          },
+          "specializations": [
+            {
+              "name": "Talent Management",
+              "description": "Recruitment and Retention"
+            },
+            {
+              "name": "Organizational Development",
+              "description": "Change Management and Culture"
+            }
+          ]
+        }
+      ]
+    },
+    "computerApplications": {
+      "postgraduate": [
+        {
+          "id": "MCA",
+          "name": "Master of Computer Applications",
+          "duration": "2 Years",
+          "intake": 120,
+          "eligibility": {
+            "qualification": "Graduation with Mathematics",
+            "minimumPercentage": 50,
+            "entranceExam": "NIMCET / State Entrance"
+          }
+        }
+      ]
+    }
+  },
+  "admissionProcess": {
+    "steps": [
+      {
+        "step": 1,
+        "title": "Fill Online Application",
+        "description": "Complete the online application form with all required details"
+      },
+      {
+        "step": 2,
+        "title": "Submit Documents",
+        "description": "Upload scanned copies of required documents"
+      },
+      {
+        "step": 3,
+        "title": "Entrance Exam/Interview",
+        "description": "Appear for the entrance examination or interview as applicable"
+      },
+      {
+        "step": 4,
+        "title": "Admission Offer",
+        "description": "Receive admission offer letter based on merit"
+      },
+      {
+        "step": 5,
+        "title": "Fee Payment",
+        "description": "Complete the fee payment process to confirm admission"
+      }
+    ],
+    "importantDates": {
+      "applicationStart": "2024-12-01",
+      "applicationEnd": "2025-05-31",
+      "entranceExam": "2025-06-15",
+      "results": "2025-07-01",
+      "admissionStart": "2025-07-15"
+    }
+  },
+  "contact": {
+    "admissionsOffice": {
+      "email": "admissions@tiu.edu.in",
+      "phone": "+91-XXXXXXXXXX",
+      "address": "Tech Innovation University, Education City, India"
+    }
+  }
+}

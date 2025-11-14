@@ -1,0 +1,110 @@
+{
+  "placementStats": {
+    "placementRate": 95,
+    "averagePackage": 1250000,
+    "highestPackage": 4500000,
+    "totalCompanies": 200,
+    "totalStudents": 1200,
+    "placedStudents": 1140
+  },
+  "yearWiseData": {
+    "2024": {
+      "placementRate": 95,
+      "averagePackage": 1250000,
+      "highestPackage": 4500000,
+      "totalOffers": 1250
+    },
+    "2023": {
+      "placementRate": 93,
+      "averagePackage": 1180000,
+      "highestPackage": 4200000,
+      "totalOffers": 1150
+    },
+    "2022": {
+      "placementRate": 91,
+      "averagePackage": 1100000,
+      "highestPackage": 4000000,
+      "totalOffers": 1080
+    }
+  },
+  "topRecruiters": {
+    "tier1": [
+      {
+        "name": "Microsoft",
+        "offers": 25,
+        "averagePackage": 1800000,
+        "highestPackage": 3500000
+      },
+      {
+        "name": "Google",
+        "offers": 20,
+        "averagePackage": 2000000,
+        "highestPackage": 4500000
+      },
+      {
+        "name": "Amazon",
+        "offers": 30,
+        "averagePackage": 1600000,
+        "highestPackage": 3200000
+      }
+    ],
+    "tier2": [
+      {
+        "name": "TCS",
+        "offers": 80,
+        "averagePackage": 700000,
+        "highestPackage": 1200000
+      },
+      {
+        "name": "Infosys",
+        "offers": 75,
+        "averagePackage": 750000,
+        "highestPackage": 1300000
+      },
+      {
+        "name": "Wipro",
+        "offers": 70,
+        "averagePackage": 720000,
+        "highestPackage": 1100000
+      },
+      {
+        "name": "Accenture",
+        "offers": 60,
+        "averagePackage": 800000,
+        "highestPackage": 1400000
+      }
+    ],
+    "tier3": [
+      "IBM",
+      "Cognizant",
+      "HCL",
+      "Deloitte",
+      "EY",
+      "Capgemini",
+      "Tech Mahindra"
+    ]
+  },
+  "departmentWise": {
+    "computerScience": {
+      "placementRate": 98,
+      "averagePackage": 1400000,
+      "highestPackage": 4500000
+    },
+    "mechanical": {
+      "placementRate": 92,
+      "averagePackage": 900000,
+      "highestPackage": 1800000
+    },
+    "electronics": {
+      "placementRate": 94,
+      "averagePackage": 1100000,
+      "highestPackage": 2200000
+    },
+    "mba": {
+      "placementRate": 96,
+      "averagePackage": 1300000,
+      "highestPackage": 3800000
+    }
+  }
+}
+

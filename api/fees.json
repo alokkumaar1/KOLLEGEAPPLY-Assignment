@@ -1,0 +1,96 @@
+{
+  "fees": [
+    {
+      "course": "B.Tech Computer Science",
+      "annualFee": 250000,
+      "duration": 4,
+      "feeRange": {
+        "min": 225000,
+        "max": 275000
+      }
+    },
+    {
+      "course": "B.Tech Mechanical Engineering",
+      "annualFee": 220000,
+      "duration": 4,
+      "feeRange": {
+        "min": 198000,
+        "max": 242000
+      }
+    },
+    {
+      "course": "B.Tech Electronics & Communication",
+      "annualFee": 230000,
+      "duration": 4,
+      "feeRange": {
+        "min": 207000,
+        "max": 253000
+      }
+    },
+    {
+      "course": "B.Tech Civil Engineering",
+      "annualFee": 200000,
+      "duration": 4,
+      "feeRange": {
+        "min": 180000,
+        "max": 220000
+      }
+    },
+    {
+      "course": "MBA - Finance",
+      "annualFee": 350000,
+      "duration": 2,
+      "feeRange": {
+        "min": 315000,
+        "max": 385000
+      }
+    },
+    {
+      "course": "MBA - Marketing",
+      "annualFee": 340000,
+      "duration": 2,
+      "feeRange": {
+        "min": 306000,
+        "max": 374000
+      }
+    },
+    {
+      "course": "MBA - Human Resources",
+      "annualFee": 320000,
+      "duration": 2,
+      "feeRange": {
+        "min": 288000,
+        "max": 352000
+      }
+    },
+    {
+      "course": "BBA",
+      "annualFee": 180000,
+      "duration": 3,
+      "feeRange": {
+        "min": 162000,
+        "max": 198000
+      }
+    },
+    {
+      "course": "MCA",
+      "annualFee": 200000,
+      "duration": 2,
+      "feeRange": {
+        "min": 180000,
+        "max": 220000
+      }
+    },
+    {
+      "course": "M.Tech Computer Science",
+      "annualFee": 280000,
+      "duration": 2,
+      "feeRange": {
+        "min": 252000,
+        "max": 308000
+      }
+    }
+  ],
+  "note": "Fees are subject to change. Additional charges may apply for hostel, library, and other facilities. Scholarships available for meritorious students.",
+  "lastUpdated": "2024-01-15"
+}
